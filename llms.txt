@@ -1,0 +1,23 @@
+# 3DLab.lv — Profesionāla 3D druka un Bambu Lab filamenti Latvijā
+
+> 3DLab.lv (SIA "DL konstrukcijas" struktūrvienība) piedāvā ātru FDM 3D drukāšanu pēc pasūtījuma ar tiešsaistes STL cenas kalkulatoru, CAD modelēšanu pēc parauga un oriģinālo Bambu Lab filamentu tirdzniecību ar piegādi visā Latvijā (Omniva un DPD pakomāti).
+
+## Galvenie pakalpojumi
+- **Tiešsaistes 3D drukas kalkulators (https://3dlab.lv/#calculator):** Augšupielādē `.STL` failu, apskati reāllaika 3D priekšskatījumā, pārbaudi gabarītus un tilpumu un uzreiz redzi cenu.
+- **Materiāli:** PETG (funkcionālām detaļām, līdz ~75 °C), PLA (prototipiem un maketiem, augsta virsmas precizitāte), TPU 95A (elastīgām blīvēm, buferiem, aizsargiem), ASA / ABS (UV un karstumizturīgām āra un auto detaļām virs 95 °C).
+- **Maksimālais drukas apjoms:** 250 × 250 × 250 mm (lielākus objektus iespējams sadalīt sekcijās).
+- **Izpildes termiņš:** standarta pasūtījumi tiek izgatavoti 24–48 stundu laikā pēc rēķina apmaksas.
+- **3D modelēšana pēc parauga:** ja klientam nav `.STL`/`.STEP` faila, iespējams atsūtīt salūzušas detaļas foto un izmērus uz `serviss@dlkonstrukcijas.lv`.
+- **Bambu Lab filamentu veikals (https://3dlab.lv/#shop):** oriģinālie PLA Matte, PETG Matte u.c. spoles un refill no 14.99 €.
+
+## Biežāk uzdotie jautājumi (AEO)
+- **Cik maksā 3D druka Latvijā?** Cena veidojas no materiāla svara, drukas laika un sagatavošanas. Ielādējot `.STL` failu 3DLab.lv kalkulatorā, cena tiek aprēķināta uzreiz sekundēs; cenas norādītas EUR ar PVN 21%.
+- **Kā notiek piegāde un apmaksa?** Piegāde ar Omniva vai DPD pakomātiem visā Latvijā (1–2 darba dienas pēc izgatavošanas). Apmaksa ar priekšapmaksas rēķinu (pārskaitījums) uz e-pastu.
+- **Vai tiek pieņemti B2B pasūtījumi?** Jā, SIA "DL konstrukcijas" izraksta oficiālus PVN rēķinus gan uzņēmumiem, gan privātpersonām no 1 gabala līdz mazām sērijām.
+
+## Uzņēmuma rekvizīti un kontakti
+- **Uzņēmums:** SIA "DL konstrukcijas" (struktūrvienība 3dlab.lv)
+- **Reģ. Nr. / PVN Nr.:** 45403032263 / LV45403032263
+- **Adrese:** Andreja Pormaļa iela 15, Jēkabpils, LV-5201, Latvija
+- **E-pasts:** serviss@dlkonstrukcijas.lv
+- **Vietne:** https://3dlab.lv
